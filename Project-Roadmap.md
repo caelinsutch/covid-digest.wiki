@@ -1,6 +1,8 @@
 Welcome to the COVID updates project!
 
-# Planned Features
+# v0.0.1
+
+[v0.0.1 Flowchart](https://drive.google.com/file/d/13IyiFujU79Wu-FsHdM4AWaEp2rkF-KJo/view?usp=sharing)
 
 ## Website
 - React website
