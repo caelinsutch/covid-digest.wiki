@@ -11,8 +11,10 @@ Welcome to the COVID updates project!
 
 ## Firebase Functions (Backend)
 - Typescript
-- HTTPS endpoint to receive and process new user data
-- Chron job
+***Main Functions***
+1. Firebase function that watches the phone numbers database for new users, then sends a welcome message to the users
+2. Webhook to recieve messages for Twillio and process them. Mainly for an unsubscribe function
+3. Chron Job 
   - Scrape top news articles on COVID for the day
   - Summarize articles
-  - Parse and send articles out via SMS
+  - Parse and send articles out via SMS to all users [reference](https://www.twilio.com/blog/2017/12/send-bulk-sms-twilio-node-js.html)
